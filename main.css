@@ -1,0 +1,295 @@
+body{
+    margin: 0px;
+}
+
+.clear-fix{
+    clear: both;
+}
+.container{
+    width: 80%;
+    margin: 0 auto;
+}
+
+.header {
+    height: 100vh;
+    background-image: url(./images/drew-coffman-1872.jpg);
+    background-size: cover;
+    background-position: center;
+
+    
+
+}
+.header .content{
+    
+    text-align: center;
+    padding: 200px;
+    color: white;
+
+}
+.header .content span{
+    font-size: 22px;
+    margin: 0px;
+
+}
+.header .content h1{
+    font-size: 75px;
+    margin: 20px 0px;
+
+
+}
+
+
+.header .content button{
+
+    padding: 14px 18px ;
+    background-color: transparent;
+    color: white;
+    border:1px white solid;
+    border-radius:8px;
+    margin: 20px 0px;
+
+
+}
+.header .content .make{
+    background-color: #8d8b4c;
+}
+
+
+
+
+
+.second-siction{
+ 
+  padding: 50px 0;
+    
+}
+
+.second-siction .second-image{
+   
+    
+    width: 45%; 
+    display: inline-block;
+    vertical-align: top;
+   
+     
+
+}
+
+.second-siction .second-image img{
+  
+    width: 100%;
+   
+    
+}
+
+ .second-siction .who-section{
+    
+    width: 45%;
+    display: inline-block;
+    padding-top: 50px;
+    padding-left:50px ;
+    
+   
+}
+.second-siction .who-section ul img{
+    width: 50px;
+    vertical-align: middle;
+
+}
+.second-siction .who-section ul{
+    list-style-type: none;
+    padding: 0;
+}
+.second-siction .who-section ul li{
+    padding-block: 10px;
+}
+   
+
+.third-section{
+
+    
+    padding: 50px;
+   
+}
+
+.third-section .contant-2{
+   
+    display: inline-block;
+    width: 45%;
+    padding-right: 50px;
+    padding-top: 50px;
+}
+
+.third-section .contant-image{
+    
+    display: inline-block;
+    width: 45%;
+    vertical-align: top;
+}
+
+.third-section .contant-image img{
+    width: 100%;
+    
+   
+}
+
+
+.fourth-section{
+   
+   
+    padding: 50px;
+}
+
+
+.fourth-section .Contact-3 .text{
+   
+    text-align: center;
+
+}
+.fourth-section .Contact-3 .item{
+   
+    width: 33.333%;
+    float: left;
+}
+.fourth-section .Contact-3 .item img{
+    width: 90%;
+}
+
+
+
+.fifth-section{
+   
+    padding: 50px 0;
+   
+    
+}
+
+.fifth-section .contact-4{
+    
+    width: 45%;
+    float: left;
+    height: 480px;
+}
+.fifth-section .contact-4 .ulre-2 img{
+    width: 50px;
+    vertical-align: middle;
+}
+
+
+.fifth-section .fifth-section-image{
+    
+    width: 45%;
+    float:left;
+    padding-left: 50px;
+    padding-bottom: 50px;
+   
+}
+.fifth-section .fifth-section-image img{
+    width: 100%;
+}
+.fifth-section .contact-4 .ulre-2{
+    list-style-type: none;
+    padding: 0;
+   
+}
+.sixth-siction{
+    background-color: #403d38;
+    padding: 50px ;
+   
+    
+    
+     height: 50vh;
+}
+.sixth-siction .item-2{
+    
+    width: 25%;
+    float: left;
+    color: #969696;
+   
+}
+.sixth-siction .item-2 h4{
+    color:white;
+    padding-left: 40px;
+}
+.sixth-siction .item-2 ul img{
+    width: 20%;
+    vertical-align: middle;
+}
+.sixth-siction .item-2 ul{
+    list-style-type: none;
+}
+.sixth-siction .item-3{
+    background-image:url(./images/contact-details-map.png) ;
+    background-position: center;
+    background-size: cover;
+
+
+}
+.sixth-siction .item-one{
+    width: 25%;
+    float: left;
+    color: #969696;
+}
+.sixth-siction .item-one h4{
+    color: white;
+}
+
+.sixth-siction .item-3{
+    width: 25%;
+    float: left;
+    color: #969696;
+    
+}
+.sixth-siction .item-3 h4{
+    color:white;
+    padding-left: 50px;
+}
+.sixth-siction .item-3 ul{
+    
+    list-style-type: none;
+}
+.sixth-siction .item-3 ul img{
+    width: 20%;
+    vertical-align: middle;
+}
+
+.sevens-siction{
+    background-color: #353330;
+    padding-bottom: 40px;
+    
+}
+
+.sevens-siction .sevens-siction-image{
+    text-align: center;
+}
+.sevens-siction p{
+    text-align: center;
+    color: #969696;
+    padding-top: 10px;
+    padding-left: 30px;
+}
+.sevens-siction-contant-5{
+    text-align: center;
+}
+.sevens-siction-contant-5 .item img{
+    width: 50px;
+}
+.sevens-siction-contant-5 .item{
+    display:inline-block;
+   
+    
+}
+
+
+
+   
+    
+
+
+
+
+
+
+
+
+
